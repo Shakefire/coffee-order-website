@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cocoa White</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Freshly brewed all day</p>
+          <h1>Order your perfect cup with a refined white-roast feel</h1>
+          <p>
+            Choose your favorite blend, adjust the size, and let our baristas
+            craft a calm, polished coffee experience.
+          </p>
+          <a href="#order" class="primary-btn">Start your order</a>
+        </div>
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+            alt="A latte being poured with foam"
+          />
+          <div class="hero-card-content">
+            <h2>Signature blend</h2>
+            <p>Velvet Vanilla Latte</p>
+            <span>Soft, creamy, and elegant</span>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <section class="menu-section">
+          <div class="section-title">
+            <p class="eyebrow">Menu</p>
+            <h2>Popular picks</h2>
+          </div>
+          <div class="menu-grid">
+            <article class="drink-card">
+              <img
+                src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=900&q=80"
+                alt="Espresso in a small ceramic cup"
+              />
+              <div class="card-body">
+                <h3>Espresso</h3>
+                <p>Bold and rich for a quick boost.</p>
+                <button class="select-btn" data-name="Espresso">Select</button>
+              </div>
+            </article>
+            <article class="drink-card">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80"
+                alt="Cappuccino topped with milk foam"
+              />
+              <div class="card-body">
+                <h3>Cappuccino</h3>
+                <p>Velvety foam with a smooth finish.</p>
+                <button class="select-btn" data-name="Cappuccino">Select</button>
+              </div>
+            </article>
+            <article class="drink-card">
+              <img
+                src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=900&q=80"
+                alt="Latte served in a white cup"
+              />
+              <div class="card-body">
+                <h3>Latte</h3>
+                <p>Creamy and comforting with your favorite syrup.</p>
+                <button class="select-btn" data-name="Latte">Select</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="order" class="order-section">
+          <div class="section-title">
+            <p class="eyebrow">Order form</p>
+            <h2>Build your drink</h2>
+          </div>
+
+          <form id="order-form">
+            <div class="form-grid">
+              <label>
+                Name
+                <input type="text" id="customer-name" placeholder="Your name" required />
+              </label>
+
+              <label>
+                Size
+                <select id="size">
+                  <option value="Small">Small</option>
+                  <option value="Medium">Medium</option>
+                  <option value="Large">Large</option>
+                </select>
+              </label>
+
+              <label>
+                Add-ins
+                <select id="add-ins">
+                  <option value="No add-ins">No add-ins</option>
+                  <option value="Vanilla syrup">Vanilla syrup</option>
+                  <option value="Oat milk">Oat milk</option>
+                  <option value="Cinnamon dust">Cinnamon dust</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="summary-card">
+              <h3>Your order</h3>
+              <p id="summary-text">Choose a drink to begin.</p>
+              <button type="submit" class="primary-btn">Place order</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
